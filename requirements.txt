@@ -1,0 +1,26 @@
+# PDF Parsing and JSON Extraction Dependencies
+
+# Core PDF processing libraries
+PyMuPDF>=1.23.0          # fitz - Fast PDF processing and text extraction
+pdfplumber>=0.9.0        # Detailed PDF analysis and table extraction
+tabula-py>=2.8.0         # Table extraction from PDFs
+
+# Data processing and manipulation
+pandas>=2.0.0            # Data analysis and manipulation
+numpy>=1.24.0            # Numerical computing support
+
+# Image processing (for chart/image detection)
+opencv-python>=4.8.0     # Computer vision library
+Pillow>=10.0.0           # Image processing library
+
+# Optional: Advanced table extraction (may require additional system dependencies)
+# camelot-py>=0.10.0     # Uncomment if you can install ghostscript and other dependencies
+
+# Optional dependencies for enhanced functionality
+# pytesseract==0.3.10    # OCR capabilities (uncomment if needed)
+# pdf2image==1.16.3      # Convert PDF to images (uncomment if needed)
+
+# Development and testing (optional)
+# pytest==7.4.3         # Testing framework
+# black==23.11.0         # Code formatter
+# flake8==6.1.0          # Linting
